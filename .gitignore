@@ -1,0 +1,12 @@
+# Données GPX personnelles — non sauvegardées sur GitHub
+Datas/
+
+# Configuration locale (mot de passe, etc.)
+config.php
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
